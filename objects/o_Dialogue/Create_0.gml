@@ -1,10 +1,11 @@
 /// @description Insert description here
 // You can write your code in this editor
 x = view_wport[0]/2
-ystart = 25
-y = ystart-400
-image_yscale = 1
-image_xscale = 6
+
+image_yscale = 2
+image_xscale = 7
+ystart = view_get_hport(0)-(sprite_height/2)
+y = ystart+400
 text = []
 progression = 0
 array_push(text,"Placeholder Text!")
@@ -20,12 +21,4 @@ Typist = scribble_typist();
 BaseSpd = 0.5
 Typist.in(BaseSpd,0);
 status = Typist.get_state()
-
-if global.Scent = 1
-{
-	textcolor = "[c_black]"
-}
-else
-{
-	textcolor = "[c_white]"
-}
+textcolor = "[c_white]"

@@ -1,6 +1,6 @@
 
 function Interact()
 {
-	OverworldPlayer.Talk = 1
+	DrawTextBox(["Yeah, I do care.", "I'm admittedly just a bit overworked, though."])
 	
 }
