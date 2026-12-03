@@ -1,2 +1,0 @@
-Enelist = [Sephiroth]
-Song = Nature
