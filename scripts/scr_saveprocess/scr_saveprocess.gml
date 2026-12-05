@@ -46,6 +46,10 @@ function scr_saveprocess(arg0)
         ossafe_file_text_writeln(myfileid);
         scr_ds_list_write(global.maxhp, 4);
         ossafe_file_text_writeln(myfileid);
+		scr_ds_list_write(global.mp, 4);
+        ossafe_file_text_writeln(myfileid);
+        scr_ds_list_write(global.maxmp, 4);
+        ossafe_file_text_writeln(myfileid);
         scr_ds_list_write(global.at, 4);
         ossafe_file_text_writeln(myfileid);
         scr_ds_list_write(global.df, 4);
@@ -71,6 +75,10 @@ function scr_saveprocess(arg0)
             file_text_write_real(myfileid, global.hp[i]);
             file_text_writeln(myfileid);
             file_text_write_real(myfileid, global.maxhp[i]);
+            file_text_writeln(myfileid);
+			file_text_write_real(myfileid, global.mp[i]);
+            file_text_writeln(myfileid);
+            file_text_write_real(myfileid, global.maxmp[i]);
             file_text_writeln(myfileid);
             file_text_write_real(myfileid, global.at[i]);
             file_text_writeln(myfileid);

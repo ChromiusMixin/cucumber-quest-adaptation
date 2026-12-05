@@ -9,7 +9,7 @@ global.tension = 0;
 
 if (global.specialbattle == 0 || global.specialbattle == 3)
 {
-    c[0] = scr_dark_marker(global.heromakex[0], global.heromakey[0], spr_krisr_dark);
+    c[0] = scr_dark_marker(global.heromakex[0], global.heromakey[0], spr_cucumber_walk_down);
     
     if (instance_exists(global.cinstance[0]))
     {

@@ -68,7 +68,7 @@
   ],
   "nineSlice": null,
   "parent": {
-    "name": "Sprites",
-    "path": "folders/Sprites.yy",
+    "name": "Dualsense",
+    "path": "folders/Sprites/Buttons/Dualsense.yy",
   },
 }

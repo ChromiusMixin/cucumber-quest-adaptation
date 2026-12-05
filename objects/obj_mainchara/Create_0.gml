@@ -47,25 +47,26 @@ walkanim = 0;
 walkbuffer = 0;
 walktimer = 0;
 image_speed = 0;
-dsprite = spr_krisd_dark;
-rsprite = spr_krisr_dark;
-usprite = spr_krisu_dark;
-lsprite = spr_krisl_dark;
-rundown = spr_krisrun_down;
-runright = spr_krisrun_right;
-runup = spr_krisrun_up;;
-runleft = spr_krisrun_left;
+dsprite = spr_cucumber_walk_down;
+rsprite = spr_cucumber_walk_down;
+usprite = spr_cucumber_walk_down;
+lsprite = spr_cucumber_walk_down;
+rundown = spr_cucumber_walk_down;
+runright = spr_cucumber_walk_down;
+runup = spr_cucumber_walk_down;
+runleft = spr_cucumber_walk_down;
 if (global.char[0] == 1)
 {
-	dsprite = spr_krisd_dark;
-	rsprite = spr_krisr_dark;
-	usprite = spr_krisu_dark;
-	lsprite = spr_krisl_dark;
-	rundown = spr_krisrun_down;
-	runright = spr_krisrun_right;
-	runup = spr_krisrun_up;;
-	runleft = spr_krisrun_left;
+	dsprite = spr_cucumber_walk_down;
+	rsprite = spr_cucumber_walk_down;
+	usprite = spr_cucumber_walk_down;
+	lsprite = spr_cucumber_walk_down;
+	rundown = spr_cucumber_walk_down;
+	runright = spr_cucumber_walk_down;
+	runup = spr_cucumber_walk_down;
+	runleft = spr_cucumber_walk_down;
 }
+
 if (global.char[0] == 2)
 {
     dsprite = spr_susied_dark;

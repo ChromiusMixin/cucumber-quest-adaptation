@@ -59,7 +59,7 @@ if (global.interact == 5)
             if (global.submenu == 22)
             {
                 scr_spell_overworld(global.spell[global.char[global.submenucoord[20]]][global.submenucoord[21]]);
-                global.tension -= global.spellcost[global.char[global.submenucoord[20]]][global.submenucoord[21]];
+                global.mp[global.char[global.submenucoord[20]]] -= global.spellcost[global.char[global.submenucoord[20]]][global.submenucoord[21]];
             }
         }
         
@@ -70,7 +70,7 @@ if (global.interact == 5)
         
         if (global.submenu == 22)
         {
-            if (global.spellcost[global.char[global.submenucoord[20]]][global.submenucoord[21]] > global.tension)
+            if (global.spellcost[global.char[global.submenucoord[20]]][global.submenucoord[21]] > global.mp[global.char[global.submenucoord[20]]])
                 close = 1;
         }
         
@@ -882,7 +882,7 @@ if (global.interact == 5)
             
             if (button1_p() && onebuffer < 0)
             {
-                if (global.spellusable[charcoord][global.submenucoord[21]] == 1 && global.tension >= global.spellcost[charcoord][global.submenucoord[21]])
+                if (global.spellusable[charcoord][global.submenucoord[21]] == 1 && global.mp[charcoord] >= global.spellcost[charcoord][global.submenucoord[21]])
                 {
                     if (global.spelltarget[charcoord][global.submenucoord[21]] == 1)
                     {

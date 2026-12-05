@@ -60,9 +60,6 @@ function scr_84_init_localization()
             ds_map_add(fm, "comicsans", fnt_ja_comicsans);
             ds_map_add(fm, "small", fnt_ja_small);
             var sm = global.chemg_sprite_map;
-            ds_map_add(sm, "spr_bnamekris", spr_ja_bnamekris);
-            ds_map_add(sm, "spr_bnameralsei", spr_ja_bnameralsei);
-            ds_map_add(sm, "spr_bnamesusie", spr_ja_bnamesusie);
             ds_map_add(sm, "spr_btact", spr_ja_btact);
             ds_map_add(sm, "spr_btdefend", spr_ja_btdefend);
             ds_map_add(sm, "spr_btfight", spr_ja_btfight);
@@ -72,10 +69,6 @@ function scr_84_init_localization()
             ds_map_add(sm, "spr_darkmenudesc", spr_ja_darkmenudesc);
             ds_map_add(sm, "spr_dmenu_captions", spr_ja_dmenu_captions);
             ds_map_add(sm, "spr_quitmessage", spr_ja_quitmessage);
-            ds_map_add(sm, "spr_thrashbody_b", spr_ja_thrashbody_b);
-            ds_map_add(sm, "spr_thrashfoot_b", spr_ja_thrashfoot_b);
-            ds_map_add(sm, "spr_thrashlogo", spr_ja_thrashlogo);
-            ds_map_add(sm, "spr_thrashstats", spr_ja_thrashstats);
             ds_map_add(sm, "spr_fieldmuslogo", spr_ja_fieldmuslogo);
         }
         else
@@ -88,9 +81,6 @@ function scr_84_init_localization()
             ds_map_add(fm, "comicsans", fnt_comicsans);
             ds_map_add(fm, "small", fnt_small);
             var sm = global.chemg_sprite_map;
-            ds_map_add(sm, "spr_bnamekris", spr_bnamekris);
-            ds_map_add(sm, "spr_bnameralsei", spr_bnameralsei);
-            ds_map_add(sm, "spr_bnamesusie", spr_bnamesusie);
             ds_map_add(sm, "spr_btact", spr_btact);
             ds_map_add(sm, "spr_btdefend", spr_btdefend);
             ds_map_add(sm, "spr_btfight", spr_btfight);
@@ -100,10 +90,6 @@ function scr_84_init_localization()
             ds_map_add(sm, "spr_darkmenudesc", spr_darkmenudesc);
             ds_map_add(sm, "spr_dmenu_captions", spr_dmenu_captions);
             ds_map_add(sm, "spr_quitmessage", spr_quitmessage);
-            ds_map_add(sm, "spr_thrashbody_b", spr_thrashbody_b);
-            ds_map_add(sm, "spr_thrashfoot_b", spr_thrashfoot_b);
-            ds_map_add(sm, "spr_thrashlogo", spr_thrashlogo);
-            ds_map_add(sm, "spr_thrashstats", spr_thrashstats);
             ds_map_add(sm, "spr_fieldmuslogo", spr_fieldmuslogo);
         }
     }

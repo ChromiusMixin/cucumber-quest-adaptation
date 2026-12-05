@@ -68,7 +68,7 @@
   ],
   "nineSlice": null,
   "parent": {
-    "name": "Sprites",
-    "path": "folders/Sprites.yy",
+    "name": "Xbox",
+    "path": "folders/Sprites/Buttons/Xbox.yy",
   },
 }

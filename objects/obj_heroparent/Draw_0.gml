@@ -51,7 +51,7 @@ if (global.hp[global.char[myself]] > 0)
         {
             snd_stop(snd_laz_c);
             
-            if (object_index == obj_herokris)
+            if (object_index == obj_hero_cucumber)
                 snd_play(snd_laz_c);
             
             if (object_index == obj_heroralsei)
@@ -118,7 +118,7 @@ if (global.hp[global.char[myself]] > 0)
         
         thissprite = spellsprite;
         index = image_index;
-        attacktimer += 0.25;
+        attacktimer += 0.334;
     }
     
     if (state == 4 && hurt == 0)

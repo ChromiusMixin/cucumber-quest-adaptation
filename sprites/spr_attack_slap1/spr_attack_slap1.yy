@@ -82,7 +82,7 @@
   ],
   "nineSlice": null,
   "parent": {
-    "name": "Sprites",
-    "path": "folders/Sprites.yy",
+    "name": "Attacks",
+    "path": "folders/Sprites/Battle/Attacks.yy",
   },
 }

@@ -11,6 +11,8 @@ lbuffer = 0;
 rbuffer = 0;
 onebuffer = 0;
 twobuffer = 0;
+vishp = [global.hp[0],global.hp[1],global.hp[2],global.hp[3]]
+vismp = [global.mp[0],global.mp[1],global.mp[2],global.mp[3]]
 global.darkzone = 1;
 global.fighting = 1;
 global.fe = 0;
@@ -22,7 +24,6 @@ global.mnfight = 0;
 global.bmenuno = 0;
 global.attacking = 0;
 global.acting = 0;
-global.tension = 0;
 global.spelldelay = 20;
 scr_spellinfo_all();
 global.tensionselect = 0;
@@ -178,7 +179,7 @@ for (i = 0; i < 3; i += 1)
     {
         havechar[0] = 1;
         charpos[0] = i;
-        global.charinstance[i] = instance_create(global.heromakex[i], global.heromakey[i], obj_herokris);
+        global.charinstance[i] = instance_create(global.heromakex[i], global.heromakey[i], obj_hero_cucumber);
         global.charinstance[i].myself = i;
         global.charinstance[i].char = 1;
         global.charinstance[i].depth = 200 - (i * 20);
@@ -208,10 +209,9 @@ for (i = 0; i < 3; i += 1)
 slmxx = 0;
 slmyy = 0;
 s_siner = 0;
-instance_create(0, 0, obj_tensionbar);
 reset = 0;
 timeron = 1;
 noreturn = 0;
-hpcolor[0] = c_aqua;
+hpcolor[0] = make_colour_rgb(140, 251, 0);
 hpcolor[1] = c_fuchsia;
 hpcolor[2] = c_lime;

@@ -2,10 +2,7 @@
   "resourceType": "GMObject",
   "resourceVersion": "1.0",
   "name": "DEVICE_GONERMAKER",
-  "spriteId": {
-    "name": "IMAGE_GONERHEAD",
-    "path": "sprites/IMAGE_GONERHEAD/IMAGE_GONERHEAD.yy",
-  },
+  "spriteId": null,
   "solid": false,
   "visible": true,
   "managed": true,

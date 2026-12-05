@@ -13,7 +13,7 @@ if (instance_exists(target))
         sh = sprite_height;
         herocheck = 0;
         
-        if (target.object_index == obj_herokris)
+        if (target.object_index == obj_hero_cucumber)
             herocheck = 1;
         
         if (target.object_index == obj_herosusie)

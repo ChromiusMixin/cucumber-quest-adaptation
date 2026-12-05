@@ -153,7 +153,7 @@ if (global.bmenuno == 2 && global.myfight == 0)
     {
         draw_set_color(c_white);
         
-        if (global.tension < global.spellcost[thischar][(page * 6) + (i * 2)])
+        if (global.mp[thischar] < global.spellcost[thischar][(page * 6) + (i * 2)])
         {
             draw_set_color(c_gray);
         }
@@ -177,7 +177,7 @@ if (global.bmenuno == 2 && global.myfight == 0)
         draw_text(xx + 30, yy + 375 + (i * 30), string_hash_to_newline(global.spellnameb[thischar][(page * 6) + (i * 2)]));
         draw_set_color(c_white);
         
-        if (global.tension < global.spellcost[thischar][(page * 6) + (i * 2) + 1])
+        if (global.mp[thischar] < global.spellcost[thischar][(page * 6) + (i * 2) + 1])
             draw_set_color(c_gray);
         
         draw_text(xx + 260, yy + 375 + (i * 30), string_hash_to_newline(global.spellnameb[thischar][(page * 6) + (i * 2) + 1]));
@@ -185,9 +185,9 @@ if (global.bmenuno == 2 && global.myfight == 0)
     
     draw_set_color(c_gray);
     draw_text(xx + spell_offset, yy + 375, string_hash_to_newline(global.spelldescb[thischar][(page * 6) + spellcoord]));
-    thiscost = round((global.spellcost[thischar][(page * 6) + spellcoord] / global.maxtension) * 100);
+    thiscost = round((global.spellcost[thischar][(page * 6) + spellcoord]));
     draw_set_color(c_orange);
-    draw_text(xx + spell_offset, yy + 440, string_hash_to_newline(string(thiscost) + scr_84_get_lang_string("obj_battlecontroller_slash_Draw_0_gml_171_0")));
+    draw_text(xx + spell_offset, yy + 440, string_hash_to_newline(string(thiscost) + string("MP")));
 }
 
 if (global.bmenuno == 4 && global.myfight == 0)
@@ -338,7 +338,7 @@ if (global.bmenuno == 9 && global.myfight == 0)
             charoffset = 36;
         }
         
-        if (global.tension < global.actcost[global.bmenucoord[11][global.charturn]][i])
+        if (global.mp[chartime] < global.actcost[global.bmenucoord[11][global.charturn]][i])
             cant = 1;
         
         if (chartime == 4)
@@ -386,9 +386,9 @@ if (global.bmenuno == 9 && global.myfight == 0)
     
     if (global.tensionselect > 0)
     {
-        thiscost = round((global.actcost[global.bmenucoord[11][global.charturn]][actcoord] / global.maxtension) * 100);
+        thiscost = round((global.actcost[global.bmenucoord[11][global.charturn]][actcoord]));
         draw_set_color(c_orange);
-        draw_text(xx + 500, yy + 440, string_hash_to_newline(string(thiscost) + scr_84_get_lang_string("obj_battlecontroller_slash_Draw_0_gml_280_0")));
+        draw_text(xx + 500, yy + 440, string_hash_to_newline(string(thiscost) + string("MP")));
     }
     
     with (global.monsterinstance[global.bmenucoord[11][global.charturn]])

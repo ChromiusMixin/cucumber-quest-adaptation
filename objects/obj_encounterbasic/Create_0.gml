@@ -16,7 +16,7 @@ with (global.cinstance[1])
 
 count = 0;
 if (global.char[0] == 1)
-    c[0] = scr_dark_marker(obj_mainchara.x, obj_mainchara.y, spr_krisr_dark);
+    c[0] = scr_dark_marker(obj_mainchara.x, obj_mainchara.y, spr_cucumber_walk_down);
 if (global.char[0] == 2)
     c[0] = scr_dark_marker(obj_mainchara.x - 6, obj_mainchara.y - 8, spr_susier_wall);
 if (global.char[0] == 3)

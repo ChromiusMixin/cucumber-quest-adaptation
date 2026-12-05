@@ -15,24 +15,27 @@ if (victory == 1 && victoried == 0)
     
     with (obj_smallface)
         instance_destroy();
-    
+
+	for (i = 0; i < 3; i += 1)
+    {
+        if (global.hp[global.char[i]] > 1)
+			global.exp[global.char[i]] += global.monsterexp[3];
+    }
+	
     for (i = 0; i < 4; i += 1)
     {
         if (global.hp[i] < 1)
             global.hp[i] = 1;
     }
-    
+	
     lastbattlewriter = 32482473284732;
     
     if (skipvictory == 0)
-    {
-        global.monstergold[3] += floor(global.tension / 10);
-        
+    {  
         if (global.charweapon[1] == 8)
             global.monstergold[3] += floor(global.monstergold[3] / 20);
         
         global.gold += global.monstergold[3];
-        global.xp += global.monsterexp[3];
         global.fc = 0;
         global.fe = 0;
         global.battlemsg[0] = scr_84_get_subst_string(scr_84_get_lang_string("obj_battlecontroller_slash_Step_0_gml_40_0"), string(global.monsterexp[3]), string(global.monstergold[3]));
@@ -56,24 +59,6 @@ if (victory == 1 && victoried == 0)
     
     if (skipvictory == 1)
         victortimer = -40;
-    
-    with (obj_tensionbar)
-    {
-        alarm[5] = 30;
-        hspeed = -5;
-        friction = -0.1;
-    }
-    
-    if (instance_exists(obj_hathyfightevent))
-    {
-        with (obj_hathyfightevent)
-            con = 30;
-        
-        victoried = 2;
-        
-        with (lastbattlewriter)
-            instance_destroy();
-    }
 }
 
 if (victoried == 1)
@@ -130,16 +115,10 @@ if (global.myfight == 0)
             if (global.bmenucoord[0][global.charturn] == 0)
                 global.bmenuno = 1;
             
-            if (global.bmenucoord[0][global.charturn] == 1 && global.char[global.charturn] != 1)
+            if (global.bmenucoord[0][global.charturn] == 1)
             {
                 onebuffer = 1;
                 global.bmenuno = 2;
-            }
-            
-            if (global.bmenucoord[0][global.charturn] == 1 && global.char[global.charturn] == 1)
-            {
-                onebuffer = 1;
-                global.bmenuno = 11;
             }
             
             if (global.bmenucoord[0][global.charturn] == 2 && tempitem[0][global.charturn] != 0)
@@ -291,7 +270,7 @@ if (global.myfight == 0)
         
         if (button1_p() && global.spell[thischar][global.bmenucoord[2][global.charturn]] != 0 && onebuffer < 0)
         {
-            if (global.spellcost[thischar][global.bmenucoord[2][global.charturn]] <= global.tension)
+            if (global.spellcost[thischar][global.bmenucoord[2][global.charturn]] <= global.mp[thischar])
             {
                 onebuffer = 2;
                 global.bmenuno = 0;
@@ -540,12 +519,12 @@ if (global.myfight == 0)
         
         if (canpress == 1)
         {
-            if (button1_p() && global.canact[thisenemy][global.bmenucoord[9][global.charturn]] == 1 && global.tension >= global.tensionselect && onebuffer < 0)
+            if (button1_p() && global.canact[thisenemy][global.bmenucoord[9][global.charturn]] == 1 && global.mp[thischar] >= global.tensionselect && onebuffer < 0)
             {
                 onebuffer = 2;
                 global.bmenuno = 0;
                 selnoise = 1;
-                global.tension -= global.actcost[thisenemy][global.bmenucoord[9][global.charturn]];
+                global.mp[thischar] -= global.actcost[thisenemy][global.bmenucoord[9][global.charturn]];
                 global.tensionselect = 0;
                 
                 if (instance_exists(global.monsterinstance[thisenemy]))

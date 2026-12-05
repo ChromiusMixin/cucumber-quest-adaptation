@@ -710,7 +710,7 @@ if (global.myfight == 3)
     {
         actcon = 10;
         
-        with (obj_herokris)
+        with (obj_hero_cucumber)
         {
             global.faceaction[myself] = 0;
             state = 0;
@@ -858,7 +858,7 @@ if (global.myfight == 3)
     {
         makekris = 0;
         
-        with (obj_herokris)
+        with (obj_hero_cucumber)
         {
             global.faceaction[myself] = 0;
             state = 0;

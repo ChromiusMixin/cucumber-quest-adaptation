@@ -42,7 +42,7 @@ function scr_84_load_ini()
             {
                 var room_id = ini_read_real(scr_ini_chapter(global.chapter, i), "Room", scr_get_id_by_room_index(room));
                 
-                if (room_id < 10000)
+                if (room_id < 9999)
                 {
                     var valid_room_index = scr_get_valid_room(global.chapter, room_id);
                     room_id = scr_get_id_by_room_index(valid_room_index);

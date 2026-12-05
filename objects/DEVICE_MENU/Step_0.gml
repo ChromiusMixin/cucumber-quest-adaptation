@@ -159,6 +159,7 @@ if (MENU_NO == 1 || MENU_NO == 4 || MENU_NO == 6 || MENU_NO == 7)
                     
                     global.filechoice = MENUCOORD[0];
                     snd_free_all();
+					snd_free(global.currentsong[1])
 					global.name = "KRIS"
 					global.truename = "SPEC"
 					scr_become_dark()

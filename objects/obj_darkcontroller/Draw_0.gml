@@ -366,13 +366,7 @@ if (global.menuno == 4)
         }
         
         draw_set_color(c_white);
-        char_desc = scr_84_get_lang_string("obj_darkcontroller_slash_Draw_0_gml_239_0");
-        
-        if (global.plot >= 30)
-            char_desc = scr_84_get_lang_string("obj_darkcontroller_slash_Draw_0_gml_240_0");
-        
-        if (global.flag[252] == 1)
-            char_desc = scr_84_get_lang_string("obj_darkcontroller_slash_Draw_0_gml_241_0");
+        char_desc = stringset("LV1 Hero#The legendary hero,#despite wishes.")
     }
     
     if (charcoord == 2)
@@ -495,7 +489,7 @@ if (global.menuno == 4)
             if (global.spellusable[charcoord][i] == 0)
                 g = 1;
             
-            if (global.spellcost[charcoord][i] > global.tension)
+            if (global.spellcost[charcoord][i] > global.mp[charcoord])
                 g = 1;
             
             if (g == 0)
@@ -513,7 +507,7 @@ if (global.menuno == 4)
                 spellnamex -= 20;
             }
             
-            draw_text(spellcostx, ch_y[i], string_hash_to_newline(string(round((global.spellcost[charcoord][i] / global.maxtension) * 100)) + "%"));
+            draw_text(spellcostx, ch_y[i], string_hash_to_newline(string((global.spellcost[charcoord][i])) + " MP"));
             draw_text(spellnamex + spell_xoff, ch_y[i], string_hash_to_newline(global.spellname[charcoord][i]));
         }
     }

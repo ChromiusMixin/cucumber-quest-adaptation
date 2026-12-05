@@ -58,6 +58,7 @@ function scr_load()
     if (global.is_console)
     {
         var hp_list = scr_ds_list_read(myfileid);
+		var mp_list = scr_ds_list_read(myfileid);
         
         for (i = 0; i < ds_list_size(hp_list); i += 1)
             global.hp[i] = ds_list_find_value(hp_list, i);
@@ -70,6 +71,18 @@ function scr_load()
             global.maxhp[i] = ds_list_find_value(maxhp_list, i);
         
         ds_list_destroy(maxhp_list);
+        ossafe_file_text_readln(myfileid);		
+		for (i = 0; i < ds_list_size(mp_list); i += 1)
+            global.mp[i] = ds_list_find_value(mp_list, i);
+        
+        ds_list_destroy(mp_list);
+        ossafe_file_text_readln(myfileid);
+        var maxmp_list = scr_ds_list_read(myfileid);
+        
+        for (i = 0; i < ds_list_size(maxmp_list); i += 1)
+            global.maxmp[i] = ds_list_find_value(maxmp_list, i);
+        
+        ds_list_destroy(maxmp_list);
         ossafe_file_text_readln(myfileid);
         var at_list = scr_ds_list_read(myfileid);
         
@@ -136,6 +149,10 @@ function scr_load()
             global.hp[i] = ossafe_file_text_read_real(myfileid);
             ossafe_file_text_readln(myfileid);
             global.maxhp[i] = ossafe_file_text_read_real(myfileid);
+            ossafe_file_text_readln(myfileid);
+            global.mp[i] = ossafe_file_text_read_real(myfileid);
+            ossafe_file_text_readln(myfileid);
+            global.maxmp[i] = ossafe_file_text_read_real(myfileid);
             ossafe_file_text_readln(myfileid);
             global.at[i] = ossafe_file_text_read_real(myfileid);
             ossafe_file_text_readln(myfileid);
@@ -323,7 +340,7 @@ function scr_load()
     
     var room_id = global.currentroom;
     
-    if (room_id < 10000)
+    if (room_id < 9999)
     {
         if (global.flag[279] == 0)
         {
@@ -331,25 +348,18 @@ function scr_load()
             var room_index = room_id;
             var room_offset = room_index;
             
-            if (room_index < 281)
-                room_offset = 281 + room_index;
+            if (room_index < 9999)
+                room_offset = room_index;
             
             room_id = room_offset;
         }
-        
-        room_id += (global.chapter * 10000);
+
         global.currentroom = room_id;
         
         if (global.filechoice != 9)
         {
             var valid_room_index = scr_get_valid_room(global.chapter, global.currentroom);
             global.currentroom = scr_get_id_by_room_index(valid_room_index);
-            
-            if (global.currentroom == scr_get_id_by_room_index(45) && global.plot >= 33)
-                global.currentroom = scr_get_id_by_room_index(49);
-            
-            if (global.currentroom == scr_get_id_by_room_index(96) && global.plot >= 130)
-                global.currentroom = scr_get_id_by_room_index(97);
         }
     }
     
@@ -360,7 +370,7 @@ function scr_load()
         enable_loading();
     
     if (scr_dogcheck())
-        __loadedroom = 131;
+        __loadedroom = PLACE_DOG;
     
     room_goto(__loadedroom);
     scr_tempsave();

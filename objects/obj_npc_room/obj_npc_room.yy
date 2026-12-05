@@ -2,10 +2,7 @@
   "resourceType": "GMObject",
   "resourceVersion": "1.0",
   "name": "obj_npc_room",
-  "spriteId": {
-    "name": "spr_npc_puzzlepiece",
-    "path": "sprites/spr_npc_puzzlepiece/spr_npc_puzzlepiece.yy",
-  },
+  "spriteId": null,
   "solid": false,
   "visible": true,
   "managed": true,

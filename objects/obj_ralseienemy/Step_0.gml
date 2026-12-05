@@ -484,7 +484,7 @@ if (global.myfight == 3)
     
     if (acting == 2 && actcon == 0)
     {
-        with (obj_herokris)
+        with (obj_hero_cucumber)
         {
             global.faceaction[myself] = 0;
             state = 0;

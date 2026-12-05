@@ -27,11 +27,11 @@ function scr_shopmenu(arg0)
                 for (i = 0; i < 3; i += 1)
                 {
                     can_index = 0;
-                    facetype = spr_headkris;
+                    facetype = spr_head_cucumber;
                     which = global.char[i];
                     
                     if (global.char[i] == 1)
-                        facetype = spr_headkris;
+                        facetype = spr_head_cucumber;
                     
                     if (global.char[i] == 2)
                         facetype = spr_headsusie;

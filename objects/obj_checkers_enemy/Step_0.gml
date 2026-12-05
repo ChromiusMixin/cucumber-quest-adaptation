@@ -349,12 +349,12 @@ if (global.myfight == 3)
         
         global.msg[0] = scr_84_get_lang_string("obj_checkers_enemy_slash_Step_0_gml_296_0");
         
-        with (obj_herokris)
+        with (obj_hero_cucumber)
             visible = 0;
         
         global.faceaction[0] = 0;
         global.charaction[0] = 0;
-        bowkris = scr_dark_marker(obj_herokris.x, obj_herokris.y, spr_krisb_bow);
+        bowkris = scr_dark_marker(obj_hero_cucumber.x, obj_hero_cucumber.y, spr_krisb_bow);
         
         with (bowkris)
         {
@@ -447,7 +447,7 @@ if (global.myfight == 3)
         
         visible = 1;
         
-        with (obj_herokris)
+        with (obj_hero_cucumber)
             visible = 1;
         
         actcon = 1;
@@ -460,7 +460,7 @@ if (global.myfight == 3)
             crown += 20;
             global.msg[0] = scr_84_get_lang_string("obj_checkers_enemy_slash_Step_0_gml_398_0");
             
-            with (obj_herokris)
+            with (obj_hero_cucumber)
                 visible = 0;
             
             with (obj_heroralsei)
@@ -470,7 +470,7 @@ if (global.myfight == 3)
             global.charaction[0] = 0;
             global.faceaction[1] = 0;
             global.charaction[1] = 0;
-            bowkris = scr_dark_marker(obj_herokris.x, obj_herokris.y, spr_krisb_bow);
+            bowkris = scr_dark_marker(obj_hero_cucumber.x, obj_hero_cucumber.y, spr_krisb_bow);
             
             with (bowkris)
             {
@@ -541,7 +541,7 @@ if (global.myfight == 3)
         with (obj_heroralsei)
             visible = 1;
         
-        with (obj_herokris)
+        with (obj_hero_cucumber)
             visible = 1;
         
         actcon = 1;

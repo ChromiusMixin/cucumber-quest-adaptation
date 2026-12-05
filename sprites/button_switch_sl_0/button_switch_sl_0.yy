@@ -68,7 +68,7 @@
   ],
   "nineSlice": null,
   "parent": {
-    "name": "Sprites",
-    "path": "folders/Sprites.yy",
+    "name": "Nintendo",
+    "path": "folders/Sprites/Buttons/Nintendo.yy",
   },
 }

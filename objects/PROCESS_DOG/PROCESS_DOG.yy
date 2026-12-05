@@ -2,10 +2,7 @@
   "resourceType": "GMObject",
   "resourceVersion": "1.0",
   "name": "PROCESS_DOG",
-  "spriteId": {
-    "name": "IMAGE_DOG",
-    "path": "sprites/IMAGE_DOG/IMAGE_DOG.yy",
-  },
+  "spriteId": null,
   "solid": false,
   "visible": true,
   "managed": true,

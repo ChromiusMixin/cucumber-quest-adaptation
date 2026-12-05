@@ -133,7 +133,7 @@ if (global.monster[myself] == 1)
             {
                 global.inv = -1;
                 target = mytarget;
-                damage = global.monsterat[myself] * 5;
+                damage = global.monsterat[myself] * 3;
                 var _targetall = target == 3;
                 
                 if (!_targetall)

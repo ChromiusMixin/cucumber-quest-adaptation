@@ -36,7 +36,7 @@ function scr_spellinfo(arg0)
             spelldescb = scr_84_get_lang_string("scr_spellinfo_slash_scr_spellinfo_gml_33_0");
             spelldesc = scr_84_get_lang_string("scr_spellinfo_slash_scr_spellinfo_gml_34_0");
             spelltarget = 1;
-            cost = 80;
+            cost = 20;
             usable = 0;
             spellusable = 1;
             break;
@@ -91,7 +91,7 @@ function scr_spellinfo(arg0)
             spelldescb = scr_84_get_lang_string("scr_spellinfo_slash_scr_spellinfo_gml_44_0");
             spelldesc = scr_84_get_lang_string("scr_spellinfo_slash_scr_spellinfo_gml_45_0");
             spelltarget = 2;
-            cost = 40;
+            cost = 15;
             usable = 0;
             spellusable = 0;
             break;
