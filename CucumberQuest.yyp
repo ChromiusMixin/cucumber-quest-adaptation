@@ -394,6 +394,7 @@
     {"id":{"name":"snd_closet_impact","path":"sounds/snd_closet_impact/snd_closet_impact.yy",},"order":114,},
     {"id":{"name":"room_ed","path":"rooms/room_ed/room_ed.yy",},"order":140,},
     {"id":{"name":"scr_retarget","path":"scripts/scr_retarget/scr_retarget.yy",},"order":141,},
+    {"id":{"name":"spr_cucumber_battle_attackready","path":"sprites/spr_cucumber_battle_attackready/spr_cucumber_battle_attackready.yy",},"order":5,},
     {"id":{"name":"obj_backgrounder_sprite","path":"objects/obj_backgrounder_sprite/obj_backgrounder_sprite.yy",},"order":141,},
     {"id":{"name":"snd_paper_surf","path":"sounds/snd_paper_surf/snd_paper_surf.yy",},"order":115,},
     {"id":{"name":"room_empty","path":"rooms/room_empty/room_empty.yy",},"order":141,},
@@ -1418,7 +1419,10 @@
     {"resourceType":"GMFolder","resourceVersion":"1.0","name":"Nautilus","folderPath":"folders/Sprites/Main Characters/Nautilus.yy","order":4,},
     {"resourceType":"GMFolder","resourceVersion":"1.0","name":"Tile Sets","folderPath":"folders/Tile Sets.yy","order":1,},
     {"resourceType":"GMFolder","resourceVersion":"1.0","name":"Timelines","folderPath":"folders/Timelines.yy","order":6,},
+<<<<<<< Updated upstream
     {"resourceType":"GMFolder","resourceVersion":"1.0","name":"Backgrounds","folderPath":"folders/Sprites/Battle/Backgrounds.yy","order":4,},
+=======
+>>>>>>> Stashed changes
   ],
   "AudioGroups": [
     {"resourceType":"GMAudioGroup","resourceVersion":"1.3","name":"audiogroup_default","targets":-1,},
