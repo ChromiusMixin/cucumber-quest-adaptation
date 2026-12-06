@@ -57,7 +57,7 @@ if (object_index == obj_hero_cucumber)
     idlesprite = spr_cucumber_battle_idle;
     defendsprite = spr_cucumber_battle_defend;
     hurtsprite = spr_cucumber_battle_hurt;
-    attackreadysprite = spr_cucumber_battle_idle
+    attackreadysprite = spr_cucumber_battle_attackready
     attacksprite = spr_cucumber_battle_attack
     itemsprite = spr_cucumber_battle_idle
     actreadysprite = spr_cucumber_battle_idle
@@ -69,7 +69,7 @@ if (object_index == obj_hero_cucumber)
     victorysprite = spr_cucumber_battle_idle
     actframes = 7;
     actreturnframes = 10;
-    attackframes = 10;
+    attackframes = 9;
     itemframes = 6;
     defendframes = 3;
     spellframes = 10;

@@ -79,7 +79,7 @@
     "backdropXOffset": 0.0,
     "backdropYOffset": 0.0,
     "xorigin": 17,
-    "yorigin": 0,
+    "yorigin": 5,
     "eventToFunction": {},
     "eventStubScript": null,
   },
