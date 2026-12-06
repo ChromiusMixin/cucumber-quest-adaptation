@@ -40,7 +40,7 @@ if (intro == 2)
     }
 }
 
-draw_set_color(c_black);
+draw_set_color(#004CAA);
 draw_rectangle(xx - 10, 481 + yy, xx + 900, (480 - bp) + yy, false);
 draw_set_color(bcolor);
 draw_rectangle(xx - 10, (480 - bp - 2) + yy, xx + 900, (480 - bp) + yy, false);

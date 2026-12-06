@@ -119,7 +119,7 @@ function scr_charbox()
                 draw_set_color(charcolor);
             
             draw_rectangle(xx + xchunk, (480 - bp - 2) + yy + mmy[c], xx + xchunk + 212, (480 - bp) + yy, false);
-            draw_set_color(c_black);
+            draw_set_color(#004CAA);
             draw_rectangle(xx + xchunk + 2, (480 - bp) + yy + mmy[c], xx + xchunk + 210, (480 - bp) + yy + mmy[c] + 33, false);
             b_offset = 480;
             
@@ -131,19 +131,19 @@ function scr_charbox()
             
             if (c == 0)
             {
-                draw_sprite(spr_head_cucumber, global.faceaction[charpos[c]], xx + 13 + xchunk, bpoff + b_offset + mmy[c]);
+                draw_sprite(spr_head_cucumber, global.faceaction[charpos[c]], xx + 13 + xchunk, bpoff + b_offset - 3 + mmy[c]);
                 draw_sprite(spr_bnamecucumber, 0, xx + 51 + xchunk, bpoff + b_offset + 3 + mmy[c]);
             }
             
             if (c == 1)
             {
-                draw_sprite(spr_headsusie, global.faceaction[charpos[c]], xx + 13 + xchunk, bpoff + b_offset + mmy[c]);
+                draw_sprite(spr_headsusie, global.faceaction[charpos[c]], xx + 13 + xchunk, bpoff + b_offset - 3 + mmy[c]);
                 draw_sprite(scr_84_get_sprite("spr_bnamesusie"), 0, xx + 51 + xchunk, bpoff + b_offset + 3 + mmy[c]);
             }
             
             if (c == 2)
             {
-                draw_sprite(spr_headralsei, global.faceaction[charpos[c]], xx + 13 + xchunk, bpoff + b_offset + mmy[c]);
+                draw_sprite(spr_headralsei, global.faceaction[charpos[c]], xx + 13 + xchunk, bpoff + b_offset - 3 + mmy[c]);
                 draw_sprite(scr_84_get_sprite("spr_bnameralsei"), 0, xx + 51 + xchunk, bpoff + b_offset + 3 + mmy[c]);
             }
             
@@ -154,8 +154,8 @@ function scr_charbox()
        
 			var _myhpdiff = global.hp[c+1] - vishp[c+1];
 			var _mympdiff = global.mp[c+1] - vismp[c+1];
-			var _myhpch = floor(_myhpdiff*0.25)+sign(_myhpdiff)
-			var _mympch = floor(_mympdiff*0.25)+sign(_mympdiff)
+			var _myhpch = floor(_myhpdiff*0.08)+sign(_myhpdiff)
+			var _mympch = floor(_mympdiff*0.08)+sign(_mympdiff)
 
 			vishp[c+1] += _myhpch
 			vismp[c+1] += _mympch

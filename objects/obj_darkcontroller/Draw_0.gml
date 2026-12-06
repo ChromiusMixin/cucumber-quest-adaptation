@@ -5,9 +5,9 @@ bpoff = -bp + bpy + yy;
 
 if (drawchar == 1)
 {
-    draw_set_color(c_black);
+    draw_set_color(#004CAA);
     draw_rectangle(xx - 10, (yy + 480) - bp, xx + 870, yy + 500, false);
-    draw_set_color(c_black);
+    draw_set_color(#004CAA);
     draw_rectangle(xx - 10, yy + tp, xx + 870, yy - 10, false);
     scr_charbox();
     

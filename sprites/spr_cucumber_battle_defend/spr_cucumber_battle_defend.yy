@@ -21,8 +21,8 @@
   "width": 64,
   "height": 49,
   "textureGroupId": {
-    "name": "consoleps4",
-    "path": "texturegroups/consoleps4",
+    "name": "default",
+    "path": "texturegroups/default",
   },
   "swatchColours": null,
   "gridX": 0,
