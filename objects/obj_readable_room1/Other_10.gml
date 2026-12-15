@@ -5,7 +5,7 @@ global.fe = 0;
 global.fc = 0;
 global.interact = 1;
 
-with (obj_darkcontroller)
+with (obj_overworld_controller)
     charcon = 0;
 
 global.msg[0] = scr_84_get_lang_string("obj_readable_room1_slash_Other_10_gml_11_0");

@@ -231,7 +231,7 @@ if (active == 1)
     if (fade == 1 || fakefade == 1)
     {
         fadeamt += 0.04;
-        draw_set_color(c_black);
+        draw_set_color(#004CAA);
         draw_set_alpha(fadeamt);
         draw_rectangle(x - 1, y - 1, x + 640, y + 300, false);
         draw_set_alpha(1);

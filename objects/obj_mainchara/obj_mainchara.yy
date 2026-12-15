@@ -3,8 +3,8 @@
   "resourceVersion": "1.0",
   "name": "obj_mainchara",
   "spriteId": {
-    "name": "spr_krisd",
-    "path": "sprites/spr_krisd/spr_krisd.yy",
+    "name": "spr_cucumber_walk_down",
+    "path": "sprites/spr_cucumber_walk_down/spr_cucumber_walk_down.yy",
   },
   "solid": false,
   "visible": true,

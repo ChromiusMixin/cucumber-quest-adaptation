@@ -1,7 +1,7 @@
 {
   "resourceType": "GMObject",
   "resourceVersion": "1.0",
-  "name": "obj_darkcontroller",
+  "name": "obj_overworld_controller",
   "spriteId": null,
   "solid": false,
   "visible": true,

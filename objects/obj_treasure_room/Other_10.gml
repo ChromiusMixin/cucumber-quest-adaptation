@@ -1,4 +1,4 @@
-with (obj_darkcontroller)
+with (obj_overworld_controller)
     charcon = 0;
 
 global.msc = 0;

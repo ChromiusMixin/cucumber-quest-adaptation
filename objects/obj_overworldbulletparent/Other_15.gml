@@ -9,7 +9,7 @@ if (active == 1)
     if (target == 3)
         scr_damage_all_overworld();
     
-    with (obj_darkcontroller)
+    with (obj_overworld_controller)
         charcon = 1;
     
     global.interact = 1;

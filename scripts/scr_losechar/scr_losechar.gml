@@ -6,7 +6,7 @@ function scr_losechar()
     for (i = 0; i < 36; i += 1)
         global.submenucoord[i] = 0;
     
-    with (obj_darkcontroller)
+    with (obj_overworld_controller)
     {
         chartotal = 0;
         havechar[0] = 0;

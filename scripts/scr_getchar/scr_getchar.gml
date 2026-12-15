@@ -20,7 +20,7 @@ function scr_getchar(arg0)
         getchar = 1;
     }
     
-    with (obj_darkcontroller)
+    with (obj_overworld_controller)
     {
         chartotal = 0;
         havechar[0] = 0;

@@ -459,7 +459,7 @@
     {"id":{"name":"obj_encounterbasic","path":"objects/obj_encounterbasic/obj_encounterbasic.yy",},"order":171,},
     {"id":{"name":"obj_caterpillarchara","path":"objects/obj_caterpillarchara/obj_caterpillarchara.yy",},"order":172,},
     {"id":{"name":"scr_lanface","path":"scripts/scr_lanface/scr_lanface.yy",},"order":173,},
-    {"id":{"name":"obj_darkcontroller","path":"objects/obj_darkcontroller/obj_darkcontroller.yy",},"order":173,},
+    {"id":{"name":"obj_overworld_controller","path":"objects/obj_overworld_controller/obj_overworld_controller.yy",},"order":173,},
     {"id":{"name":"obj_healwriter","path":"objects/obj_healwriter/obj_healwriter.yy",},"order":174,},
     {"id":{"name":"scr_noface","path":"scripts/scr_noface/scr_noface.yy",},"order":175,},
     {"id":{"name":"obj_menuwriter","path":"objects/obj_menuwriter/obj_menuwriter.yy",},"order":175,},

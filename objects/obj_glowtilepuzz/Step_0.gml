@@ -84,7 +84,7 @@ if (active == 1)
         snd_play(snd_noise);
         failamt += 1;
         
-        if (failamt >= 3 && talked == 0 && global.interact == 0 && obj_darkcontroller.atalk == 0 && room == room_field_puzzle1)
+        if (failamt >= 3 && talked == 0 && global.interact == 0 && obj_overworld_controller.atalk == 0 && room == room_field_puzzle1)
         {
             talked = 1;
             global.interact = 1;
@@ -110,7 +110,7 @@ if (active == 1)
                 global.msg[1] = scr_84_get_lang_string("obj_glowtilepuzz_slash_Step_0_gml_92_0");
             }
             
-            if (scr_havechar(2) && obj_darkcontroller.atalk == 0)
+            if (scr_havechar(2) && obj_overworld_controller.atalk == 0)
             {
                 global.msg[0] = scr_84_get_lang_string("obj_glowtilepuzz_slash_Step_0_gml_98_0");
                 global.msg[1] = scr_84_get_lang_string("obj_glowtilepuzz_slash_Step_0_gml_99_0");
@@ -118,7 +118,7 @@ if (active == 1)
                 global.msg[3] = scr_84_get_lang_string("obj_glowtilepuzz_slash_Step_0_gml_101_0");
             }
             
-            if (scr_havechar(2) && obj_darkcontroller.atalk == 1)
+            if (scr_havechar(2) && obj_overworld_controller.atalk == 1)
             {
                 global.fc = 1;
                 global.fe = 0;

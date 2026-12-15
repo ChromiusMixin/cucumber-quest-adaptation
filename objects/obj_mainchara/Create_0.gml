@@ -15,16 +15,10 @@ battleheart.image_alpha = 0;
 battleheart.image_speed = 0;
 battlealpha = 0;
 becamebattle = 0;
-darkmode = global.darkzone;
 stepsound = snd_nosound
-
-if (darkmode == 1)
-{
-    stepping = 1;
-    image_xscale = 2;
-    image_yscale = 2;
-}
-
+stepping = 1;
+image_xscale = 2;
+image_yscale = 2;
 cutscene = 0;
 press_l = 0;
 press_r = 0;

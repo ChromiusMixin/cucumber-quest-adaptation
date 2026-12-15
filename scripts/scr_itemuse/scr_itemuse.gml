@@ -68,7 +68,7 @@ function scr_itemuse(arg0)
         case 4:
             global.interact = 6;
             
-            with (obj_darkcontroller)
+            with (obj_overworld_controller)
                 charcon = 0;
             
             global.menuno = -1;
@@ -225,7 +225,7 @@ function scr_itemuse(arg0)
             break;
         
         case 301:
-            with (obj_darkcontroller)
+            with (obj_overworld_controller)
                 charcon = 0;
             
             global.menuno = -1;
@@ -243,7 +243,7 @@ function scr_itemuse(arg0)
         case 302:
             global.interact = 6;
             
-            with (obj_darkcontroller)
+            with (obj_overworld_controller)
                 charcon = 0;
             
             global.menuno = -1;
@@ -259,7 +259,7 @@ function scr_itemuse(arg0)
         case 313:
             global.interact = 6;
             
-            with (obj_darkcontroller)
+            with (obj_overworld_controller)
                 charcon = 0;
             
             global.menuno = -1;

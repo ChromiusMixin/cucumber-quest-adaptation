@@ -31,15 +31,9 @@ if (global.interact == 0)
     {
         if (global.flag[7] == 0 && battlemode == 0)
         {
-            with (obj_darkcontroller)
+            with (obj_overworld_controller)
                 threebuffer = 2;
-            
-            with (obj_overworldc)
-            {
-                movenoise = 1;
-                threebuffer = 2;
-            }
-            
+
             global.menuno = 0;
             global.interact = 5;
             threebuffer = 2;
@@ -80,19 +74,6 @@ if (global.interact == 0)
     
     if (run == 1)
     {
-        if (darkmode == 0)
-        {
-            wspeed = bwspeed + 0.5;
-            
-            if (runtimer > 20)
-                wspeed = bwspeed + 1;
-            
-            if (runtimer > 120)
-                wspeed = bwspeed + 1.5;
-        }
-        
-        if (darkmode == 1)
-        {
             wspeed = bwspeed + 1;
             
             if (runtimer > 20)
@@ -100,7 +81,6 @@ if (global.interact == 0)
             
             if (runtimer > 120)
                 wspeed = bwspeed + 2.5;
-        }
     }
     
     if (run == 0)
@@ -580,24 +560,23 @@ if (onebuffer < 0)
         if (button1_p())
         {
             thisinteract = 0;
-            d = global.darkzone + 1;
             
             if (global.facing == 1)
             {
-                if (collision_rectangle(x + (sprite_width / 2), y + (6 * d) + (sprite_height / 2), x + sprite_width + (13 * d), y + sprite_height, obj_interactable, false, true))
+                if (collision_rectangle(x + (sprite_width / 2), y + 12 + (sprite_height / 2), x + sprite_width + 26, y + sprite_height, obj_interactable, false, true))
                     thisinteract = 1;
                 
-                if (collision_rectangle(x + (sprite_width / 2), y + (6 * d) + (sprite_height / 2), x + sprite_width + (13 * d), y + sprite_height, obj_interactablesolid, false, true))
+                if (collision_rectangle(x + (sprite_width / 2), y + 12 + (sprite_height / 2), x + sprite_width + 26, y + sprite_height, obj_interactablesolid, false, true))
                     thisinteract = 2;
             }
             
             if (thisinteract > 0)
             {
                 if (thisinteract == 1)
-                    interactedobject = collision_rectangle(x + (sprite_width / 2), y + (6 * d) + (sprite_height / 2), x + sprite_width + (13 * d), y + sprite_height, obj_interactable, false, true);
+                    interactedobject = collision_rectangle(x + (sprite_width / 2), y + 12 + (sprite_height / 2), x + sprite_width + 26, y + sprite_height, obj_interactable, false, true);
                 
                 if (thisinteract == 2)
-                    interactedobject = collision_rectangle(x + (sprite_width / 2), y + (6 * d) + (sprite_height / 2), x + sprite_width + (13 * d), y + sprite_height, obj_interactablesolid, false, true);
+                    interactedobject = collision_rectangle(x + (sprite_width / 2), y + 12 + (sprite_height / 2), x + sprite_width + 26, y + sprite_height, obj_interactablesolid, false, true);
                 
                 if (interactedobject != -4)
                 {
@@ -613,20 +592,20 @@ if (onebuffer < 0)
             
             if (global.facing == 3)
             {
-                if (collision_rectangle(x + (sprite_width / 2), y + (6 * d) + (sprite_height / 2), x - (13 * d), y + sprite_height, obj_interactable, false, true))
+                if (collision_rectangle(x + (sprite_width / 2), y + 12 + (sprite_height / 2), x - 26, y + sprite_height, obj_interactable, false, true))
                     thisinteract = 1;
                 
-                if (collision_rectangle(x + (sprite_width / 2), y + (6 * d) + (sprite_height / 2), x - (13 * d), y + sprite_height, obj_interactablesolid, false, true))
+                if (collision_rectangle(x + (sprite_width / 2), y + 12 + (sprite_height / 2), x - 26, y + sprite_height, obj_interactablesolid, false, true))
                     thisinteract = 2;
             }
             
             if (thisinteract > 0)
             {
                 if (thisinteract == 1)
-                    interactedobject = collision_rectangle(x + (sprite_width / 2), y + (6 * d) + (sprite_height / 2), x - (13 * d), y + sprite_height, obj_interactable, false, true);
+                    interactedobject = collision_rectangle(x + (sprite_width / 2), y + 12 + (sprite_height / 2), x - 26, y + sprite_height, obj_interactable, false, true);
                 
                 if (thisinteract == 2)
-                    interactedobject = collision_rectangle(x + (sprite_width / 2), y + (6 * d) + (sprite_height / 2), x - (13 * d), y + sprite_height, obj_interactablesolid, false, true);
+                    interactedobject = collision_rectangle(x + (sprite_width / 2), y + 12 + (sprite_height / 2), x - 26, y + sprite_height, obj_interactablesolid, false, true);
                 
                 if (interactedobject != -4)
                 {
@@ -642,20 +621,20 @@ if (onebuffer < 0)
             
             if (global.facing == 0)
             {
-                if (collision_rectangle(x + (4 * d), y + (28 * d), (x + sprite_width) - (4 * d), y + sprite_height + (15 * d), obj_interactable, false, true))
+                if (collision_rectangle(x + 8, y + 56, (x + sprite_width) - 8, y + sprite_height + 30, obj_interactable, false, true))
                     thisinteract = 1;
                 
-                if (collision_rectangle(x + (4 * d), y + (28 * d), (x + sprite_width) - (4 * d), y + sprite_height + (15 * d), obj_interactablesolid, false, true))
+                if (collision_rectangle(x + 8, y + 56, (x + sprite_width) - 8, y + sprite_height + 30, obj_interactablesolid, false, true))
                     thisinteract = 2;
             }
             
             if (thisinteract > 0)
             {
                 if (thisinteract == 1)
-                    interactedobject = collision_rectangle(x + (4 * d), y + (28 * d), (x + sprite_width) - (4 * d), y + sprite_height + (15 * d), obj_interactable, false, true);
+                    interactedobject = collision_rectangle(x + 8, y + 56, (x + sprite_width) - 8, y + sprite_height + 30, obj_interactable, false, true);
                 
                 if (thisinteract == 2)
-                    interactedobject = collision_rectangle(x + (4 * d), y + (28 * d), (x + sprite_width) - (4 * d), y + sprite_height + (15 * d), obj_interactablesolid, false, true);
+                    interactedobject = collision_rectangle(x + 8, y + 56, (x + sprite_width) - 8, y + sprite_height + 30, obj_interactablesolid, false, true);
                 
                 if (interactedobject != -4)
                 {
@@ -671,20 +650,20 @@ if (onebuffer < 0)
             
             if (global.facing == 2)
             {
-                if (collision_rectangle(x + 3, (y + sprite_height) - (5 * d), (x + sprite_width) - (5 * d), y + (5 * d), obj_interactable, false, true))
+                if (collision_rectangle(x + 3, (y + sprite_height) - 10, (x + sprite_width) - 10, y + 10, obj_interactable, false, true))
                     thisinteract = 1;
                 
-                if (collision_rectangle(x + 3, (y + sprite_height) - (5 * d), (x + sprite_width) - (5 * d), y + (5 * d), obj_interactablesolid, false, true))
+                if (collision_rectangle(x + 3, (y + sprite_height) - 10, (x + sprite_width) - 10, y + 10, obj_interactablesolid, false, true))
                     thisinteract = 2;
             }
             
             if (thisinteract > 0)
             {
                 if (thisinteract == 1)
-                    interactedobject = collision_rectangle(x + (3 * d), (y + sprite_height) - (5 * d), (x + sprite_width) - (5 * d), y + (5 * d), obj_interactable, false, true);
+                    interactedobject = collision_rectangle(x + 6, (y + sprite_height) - 10, (x + sprite_width) - 10, y + 10, obj_interactable, false, true);
                 
                 if (thisinteract == 2)
-                    interactedobject = collision_rectangle(x + (3 * d), (y + sprite_height) - (5 * d), (x + sprite_width) - (5 * d), y + (5 * d), obj_interactablesolid, false, true);
+                    interactedobject = collision_rectangle(x + 6, (y + sprite_height) - 10, (x + sprite_width) - 10, y + 10, obj_interactablesolid, false, true);
                 
                 if (interactedobject != -4)
                 {
