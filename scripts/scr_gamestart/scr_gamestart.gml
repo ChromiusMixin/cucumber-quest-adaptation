@@ -111,7 +111,8 @@ function scr_gamestart()
     global.at[3] = 10;
 	global.df[3] = 2;
     global.mag[3] = 3;
-    global.spell[1][0] = 2;
+    global.spell[1][0] = 1;
+	global.spell[1][1] = 2;
     global.spell[2][0] = 4;
     global.spell[3][0] = 3;
     global.spell[3][1] = 2;

@@ -20,13 +20,14 @@ function scr_spellinfo(arg0)
             spelldescb = scr_84_get_lang_string("scr_spellinfo_slash_scr_spellinfo_gml_18_0");
             break;
         
-        case 1:
-            spellname = scr_84_get_lang_string("scr_spellinfo_slash_scr_spellinfo_gml_21_0");
-            spellnameb = scr_84_get_lang_string("scr_spellinfo_slash_scr_spellinfo_gml_22_0");
-            spelldescb = scr_84_get_lang_string("scr_spellinfo_slash_scr_spellinfo_gml_23_0");
-            spelldesc = scr_84_get_lang_string("scr_spellinfo_slash_scr_spellinfo_gml_24_0");
+		case 1:
+            spellname = stringset("FireShock");
+            spellnameb = stringset("FireShock");
+            spelldescb = stringset("Damage w/#FIRE");
+            spelldesc = stringset("Deal magical FIRE damage to#one enemy.");
             spelltarget = 2;
-            cost = 125;
+            cost = 10;
+            usable = 0;
             spellusable = 0;
             break;
         

@@ -10,8 +10,8 @@ function scr_spelltext(arg0, arg1)
         case 0:
             break;
         
-        case 1:
-            global.msg[0] = scr_84_get_subst_string(scr_84_get_lang_string("scr_spelltext_slash_scr_spelltext_gml_14_0"), global.charname[global.char[caster]]);
+		case 1:
+            global.msg[0] = stringsetsub("* ~1 cast FIRESHOCK!/%", global.charname[global.char[caster]]);
             break;
         
         case 2:
