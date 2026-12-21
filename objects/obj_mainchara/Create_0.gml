@@ -84,6 +84,7 @@ if (global.char[0] == 3)
 	runup = spr_ralseifloat_up_ch1
 	runleft = spr_ralseifloat_left_ch1
 }
+
 fun = 0;
 runmove = 0;
 
