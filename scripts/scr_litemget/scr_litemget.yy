@@ -5,7 +5,7 @@
   "isDnD": false,
   "isCompatibility": false,
   "parent": {
-    "name": "Scripts",
-    "path": "folders/Scripts.yy",
+    "name": "Light Items (Remove)",
+    "path": "folders/Scripts/Items/Light Items (Remove).yy",
   },
 }

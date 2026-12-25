@@ -74,7 +74,7 @@
   ],
   "nineSlice": null,
   "parent": {
-    "name": "Sprites",
-    "path": "folders/Sprites.yy",
+    "name": "Susie",
+    "path": "folders/Sprites/Main Characters (DELTARUNE)/Susie.yy",
   },
 }

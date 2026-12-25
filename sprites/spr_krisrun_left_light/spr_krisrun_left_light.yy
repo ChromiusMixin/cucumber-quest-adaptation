@@ -78,7 +78,7 @@
   ],
   "nineSlice": null,
   "parent": {
-    "name": "Sprites",
-    "path": "folders/Sprites.yy",
+    "name": "Light World",
+    "path": "folders/Sprites/Main Characters (DELTARUNE)/Kris/Light World.yy",
   },
 }

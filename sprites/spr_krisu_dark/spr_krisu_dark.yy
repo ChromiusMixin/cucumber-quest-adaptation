@@ -74,7 +74,7 @@
   ],
   "nineSlice": null,
   "parent": {
-    "name": "Sprites",
-    "path": "folders/Sprites.yy",
+    "name": "Overworld",
+    "path": "folders/Sprites/Main Characters (DELTARUNE)/Kris/Dark World/Overworld.yy",
   },
 }

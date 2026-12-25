@@ -76,7 +76,7 @@
   ],
   "nineSlice": null,
   "parent": {
-    "name": "Sprites",
-    "path": "folders/Sprites.yy",
+    "name": "K.Round",
+    "path": "folders/Sprites/Battle/Enemies/K.Round.yy",
   },
 }

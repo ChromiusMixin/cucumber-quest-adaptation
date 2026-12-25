@@ -70,7 +70,7 @@
   ],
   "nineSlice": null,
   "parent": {
-    "name": "Sprites",
-    "path": "folders/Sprites.yy",
+    "name": "Overworld",
+    "path": "folders/Sprites/Main Characters (DELTARUNE)/Susie/Dark World/Overworld.yy",
   },
 }

@@ -1,2 +1,2 @@
-__view_set(e__VW.XView, camera, camerax);
-__view_set(e__VW.YView, camera, cameray);
+camerax_set(_camerax, camera)
+cameray_set(_cameray, camera)

@@ -74,7 +74,7 @@
   ],
   "nineSlice": null,
   "parent": {
-    "name": "Sprites",
-    "path": "folders/Sprites.yy",
+    "name": "Bloxer",
+    "path": "folders/Sprites/Battle/Enemies/Bloxer.yy",
   },
 }

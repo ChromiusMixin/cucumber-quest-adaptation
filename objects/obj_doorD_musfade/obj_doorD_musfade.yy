@@ -36,7 +36,7 @@
   "properties": [],
   "overriddenProperties": [],
   "parent": {
-    "name": "Objects",
-    "path": "folders/Objects.yy",
+    "name": "Markers & Collision",
+    "path": "folders/Objects/Markers & Collision.yy",
   },
 }

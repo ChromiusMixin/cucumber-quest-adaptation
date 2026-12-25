@@ -70,7 +70,7 @@
   ],
   "nineSlice": null,
   "parent": {
-    "name": "Sprites",
-    "path": "folders/Sprites.yy",
+    "name": "SOUL (To be deleted)",
+    "path": "folders/Sprites/SOUL (To be deleted).yy",
   },
 }

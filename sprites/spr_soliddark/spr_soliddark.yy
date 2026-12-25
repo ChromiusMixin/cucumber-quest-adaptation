@@ -68,7 +68,7 @@
   ],
   "nineSlice": null,
   "parent": {
-    "name": "Sprites",
-    "path": "folders/Sprites.yy",
+    "name": "Markers & Collision",
+    "path": "folders/Sprites/Markers & Collision.yy",
   },
 }

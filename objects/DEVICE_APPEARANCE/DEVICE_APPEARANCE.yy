@@ -31,7 +31,7 @@
   "properties": [],
   "overriddenProperties": [],
   "parent": {
-    "name": "Objects",
-    "path": "folders/Objects.yy",
+    "name": "DEVICEs",
+    "path": "folders/Objects/DEVICEs.yy",
   },
 }

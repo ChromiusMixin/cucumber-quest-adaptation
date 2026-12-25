@@ -54,6 +54,7 @@ function scr_gamestart()
         global.at[i] = 10;
         global.df[i] = 2;
         global.mag[i] = 0;
+		global.lvl[i] = 1;
 		global.exp[i] = 0;
         global.guts[i] = 0;
         global.charweapon[i] = 1;
@@ -89,33 +90,42 @@ function scr_gamestart()
     global.chararmor2[0] = 0;
     global.hp[0] = 0;
     global.maxhp[0] = 0;
-    global.hp[1] = 70;
-    global.maxhp[1] = 70;
-	global.mp[1] = 50;
-	global.maxmp[1] = 50;
-    global.at[1] = 5;
-	global.df[1] = 1;
-	global.mag[1] = 7;
-    global.charweapon[2] = 2;
-    global.hp[2] = 65;
-    global.maxhp[2] = 65;
-	global.mp[2] = 35;
-	global.maxmp[2] = 35;
-    global.at[2] = 14;
-    global.mag[2] = 1;
-    global.charweapon[3] = 3;
-    global.hp[3] = 100;
-    global.maxhp[3] = 100;
-	global.mp[3] = 60;
-	global.maxmp[3] = 60;
-    global.at[3] = 10;
-	global.df[3] = 2;
-    global.mag[3] = 3;
-    global.spell[1][0] = 1;
-	global.spell[1][1] = 2;
-    global.spell[2][0] = 4;
-    global.spell[3][0] = 3;
-    global.spell[3][1] = 2;
+    global.hp[Charaslot_Cucumber] = 70;
+    global.maxhp[Charaslot_Cucumber] = 70;
+	global.mp[Charaslot_Cucumber] = 50;
+	global.maxmp[Charaslot_Cucumber] = 50;
+    global.at[Charaslot_Cucumber] = 5;
+	global.df[Charaslot_Cucumber] = 1;
+	global.mag[Charaslot_Cucumber] = 7;
+    global.charweapon[Charaslot_Almond] = 2;
+    global.hp[Charaslot_Almond] = 60;
+    global.maxhp[Charaslot_Almond] = 60;
+	global.mp[Charaslot_Almond] = 30;
+	global.maxmp[Charaslot_Almond] = 30;
+    global.at[Charaslot_Almond] = 9;
+    global.mag[Charaslot_Almond] = 3;
+    global.charweapon[Charaslot_Carrot] = 3;
+    global.hp[Charaslot_Carrot] = 100;
+    global.maxhp[Charaslot_Carrot] = 100;
+	global.mp[Charaslot_Carrot] = 60;
+	global.maxmp[Charaslot_Carrot] = 60;
+    global.at[Charaslot_Carrot] = 10;
+	global.df[Charaslot_Carrot] = 2;
+    global.mag[Charaslot_Carrot] = 3;
+	global.hp[Charaslot_Nautilus] = 80
+	global.maxhp[Charaslot_Nautilus] = 80
+	global.mp[Charaslot_Nautilus] = 60
+	global.maxmp[Charaslot_Nautilus] = 60
+	global.mp[Charaslot_Nautilus] = 80
+	global.at[Charaslot_Nautilus] = 4
+	global.df[Charaslot_Nautilus] = 2
+	global.mag[Charaslot_Nautilus] = 7
+	
+    global.spell[Charaslot_Cucumber][0] = 1;
+	global.spell[Charaslot_Cucumber][1] = 2;
+    global.spell[Charaslot_Almond][0] = 4; //These are
+    global.spell[Charaslot_Carrot][0] = 3; //Unfortunately and obviously
+    global.spell[Charaslot_Carrot][1] = 2; //still DELTARUNE spells lol
     scr_spellinfo_all();
     global.item[0] = 0;
     global.item[1] = 0;
@@ -254,8 +264,8 @@ function scr_gamestart()
     
     for (i = 0; i < 9; i += 1)
     {
-        global.litem[i] = 0;
-        global.litemname[i] = "";
+        //global.litem[i] = 0;
+        //global.litemname[i] = "";
         global.phone[i] = 0;
         global.phonename[i] = "";
     }
@@ -274,11 +284,12 @@ function scr_gamestart()
     for (i = 0; i < 9999; i += 1)
         global.flag[i] = 0;
     
-    global.litem[0] = 0;
-    global.litemname[0] = " ";
+    //global.litem[0] = 0;
+    //global.litemname[0] = " ";
     global.phone[0] = 201;
     global.phonename[0] = scr_84_get_lang_string("scr_gamestart_slash_scr_gamestart_gml_343_0");
-    global.lcharname = scr_84_get_lang_string("scr_gamestart_slash_scr_gamestart_gml_345_0");
+    /*
+	global.lcharname = scr_84_get_lang_string("scr_gamestart_slash_scr_gamestart_gml_345_0");
     global.lweapon = 2;
     global.larmor = 3;
     global.lxp = 0;
@@ -290,10 +301,11 @@ function scr_gamestart()
     global.ldf = 10;
     global.lwstrength = 1;
     global.ladef = 0;
+	*/
     global.facing = 0;
-    global.flag[15] = 1;
-    global.flag[16] = 0.85;
-    global.flag[17] = 0.6;
+    FL_SoundVolume = 1;
+    FL_MusicVolume = 0.85;
+    FL_MasterVolume = 0.6;
     audio_set_master_gain(0, global.flag[17]);
     
     for (i = 0; i < 10; i += 1)

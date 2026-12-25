@@ -1,12 +1,10 @@
-if (active == 0)
-{
-    camerax = __view_get(e__VW.XView, camera);
-    cameray = __view_get(e__VW.YView, camera);
+if (active == 0) {
+    _camerax = camerax(camera)
+    _cameray = cameray(camera)
     
-    if (global.flag[12] == 0)
-    {
-        __view_set(e__VW.XView, camera, camerax + shakex);
-        __view_set(e__VW.YView, camera, cameray + shakey);
+    if (global.flag[12] == 0) {
+		camerax_set(_camerax + shakex, camera)
+		cameray_set(_cameray + shakey, camera)
     }
     
     shakesign = -shakesign;

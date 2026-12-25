@@ -68,7 +68,7 @@
   ],
   "nineSlice": null,
   "parent": {
-    "name": "Sprites",
-    "path": "folders/Sprites.yy",
+    "name": "Boss",
+    "path": "folders/Sprites/Main Characters (DELTARUNE)/Susie/Dark World/Boss.yy",
   },
 }

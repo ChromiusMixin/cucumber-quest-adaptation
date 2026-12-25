@@ -70,7 +70,7 @@
   ],
   "nineSlice": null,
   "parent": {
-    "name": "Sprites",
-    "path": "folders/Sprites.yy",
+    "name": "Bullets (Unused)",
+    "path": "folders/Sprites/Battle/Bullets (Unused).yy",
   },
 }

@@ -78,7 +78,7 @@
   ],
   "nineSlice": null,
   "parent": {
-    "name": "Sprites",
-    "path": "folders/Sprites.yy",
+    "name": "Battle",
+    "path": "folders/Sprites/Main Characters (DELTARUNE)/Ralsei/Battle.yy",
   },
 }

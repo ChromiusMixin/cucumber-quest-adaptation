@@ -70,7 +70,7 @@
   ],
   "nineSlice": null,
   "parent": {
-    "name": "UI",
-    "path": "folders/Sprites/Battle/UI.yy",
+    "name": "Buttons",
+    "path": "folders/Sprites/Battle/UI/Buttons.yy",
   },
 }

@@ -94,7 +94,7 @@
   ],
   "nineSlice": null,
   "parent": {
-    "name": "Sprites",
-    "path": "folders/Sprites.yy",
+    "name": "Overworld Menu",
+    "path": "folders/Sprites/Overworld Menu.yy",
   },
 }
