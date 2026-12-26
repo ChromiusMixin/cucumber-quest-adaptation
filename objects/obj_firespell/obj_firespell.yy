@@ -3,8 +3,8 @@
   "resourceVersion": "1.0",
   "name": "obj_firespell",
   "spriteId": {
-    "name": "spr_firespell_flame",
-    "path": "sprites/spr_firespell_flame/spr_firespell_flame.yy",
+    "name": "spr_firespell_cast",
+    "path": "sprites/spr_firespell_cast/spr_firespell_cast.yy",
   },
   "solid": false,
   "visible": true,
@@ -27,6 +27,7 @@
   "eventList": [
     {"resourceType":"GMEvent","resourceVersion":"1.0","name":"","isDnD":false,"eventNum":0,"eventType":0,"collisionObjectId":null,},
     {"resourceType":"GMEvent","resourceVersion":"1.0","name":"","isDnD":false,"eventNum":0,"eventType":8,"collisionObjectId":null,},
+    {"resourceType":"GMEvent","resourceVersion":"1.0","name":"","isDnD":false,"eventNum":0,"eventType":3,"collisionObjectId":null,},
   ],
   "properties": [],
   "overriddenProperties": [],

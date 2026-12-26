@@ -11,26 +11,41 @@ function scr_spell(arg0, arg1)
         case 0:
             break;
         
-		case 1: //FireShock
-            cancelattack = 0;
-            global.spelldelay = 30;
-            
-            if (global.monster[star] == 0)
-                scr_retarget_spell();
-            
+		case 1: //Fireball
+			cancelattack = 0
+			global.spelldelay = 60
+		
             if (cancelattack == 0)
             {
                 var minbattlemag = clamp(global.battlemag[arg1] - 10, 1, 999);
-                global.spelldelay = 40;
+               
                 damage = ceil((minbattlemag * 20) + 60 * random_range(1.05, 0.95));
-                attack = instance_create(global.monsterx[star], global.monstery[star], obj_firespell);
+                
+                attack = instance_create
+                (
+                    global.charinstance[caster].x + global.charinstance[caster].sprite_width, 
+                    global.charinstance[caster].y + global.charinstance[caster].sprite_height/2, 
+                    obj_firespell
+                );
                 attack.damage = damage;
                 attack.star = star;
                 attack.caster = caster;
                 attack.target = global.monsterinstance[star];
+                attack.speed = 12
+                /* with (global.charinstance[star])
+                {
+                    attack = instance_create_depth
+                        (
+                            x,
+                            y,
+                            global.charinstance[star].depth-1,
+                            obj_firespell,
+                            {damage : damage, star : star, caster : caster, target : global.monsterinstance[star]}
+                        );
+                }*/
             }
-			
-            break;  
+            
+            break;
         
         case 2:
             healnum = round(global.battlemag[arg1] * 5 * random_range(0.96, 1.04));

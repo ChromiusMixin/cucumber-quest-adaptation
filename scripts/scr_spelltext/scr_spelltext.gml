@@ -11,7 +11,7 @@ function scr_spelltext(arg0, arg1)
             break;
         
 		case 1:
-            global.msg[0] = stringsetsub("* ~1 cast FIRESHOCK!/%", global.charname[global.char[caster]]);
+            global.msg[0] = stringsetsub("* ~1 cast FIREBALL!/%", global.charname[global.char[caster]]);
             break;
         
         case 2:

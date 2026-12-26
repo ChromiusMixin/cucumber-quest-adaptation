@@ -21,10 +21,10 @@ function scr_spellinfo(arg0)
             break;
         
 		case 1:
-            spellname = stringset("FireShock");
-            spellnameb = stringset("FireShock");
+            spellname = stringset("Fireball");
+            spellnameb = stringset("Fireball");
             spelldescb = stringset("Damage w/#FIRE");
-            spelldesc = stringset("Deal magical FIRE damage to#one enemy.");
+            spelldesc = stringset("Deal slight FIRE damage to one enemy.");
             spelltarget = 2;
             cost = 10;
             usable = 0;
